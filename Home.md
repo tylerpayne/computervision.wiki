@@ -1,1 +1,1 @@
-Welcome to the SIFT wiki!
+Welcome to the wiki!
